@@ -1,0 +1,22 @@
+POST http://localhost:3000/register
+Content-Type: application/json
+
+{
+  "username": "adam_richard",
+  "password": "richard_567",
+  "name": "Adam Richard",
+  "gender": "male"
+}
+
+###
+POST http://localhost:3000/login 
+Content-Type: application/json
+
+{
+    "username": "adam_richard",
+  "password": "richard_567"
+}
+
+###
+GET http://localhost:3000/user/following
+Authorization: bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo3LCJuYW1lIjoiQWRhbSBSaWNoYXJkIiwidXNlcm5hbWUiOiJhZGFtX3JpY2hhcmQiLCJwYXNzd29yZCI6IiQyYiQxMCRldEd2M2t6NnJ1a3ZBWTFJTDJmd3RPZXhlZVp6emJzQW0vWXd6RmRYeXhDSTN0V00xbTIvZSIsImdlbmRlciI6Im1hbGUiLCJpYXQiOjE3MjQyNTQwMTN9.ptAZip7Awt0i69gn4qXJWT24E_DlZkVXG_qU-QyKzoM
